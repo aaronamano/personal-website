@@ -18,8 +18,8 @@ export default function AboutMe() {
                     <p className="text-secondary text-sm"><b>linkedin</b>: <a href="https://linkedin.com/in/aaronamano" className='text-blue-600 underline underline-offset-4'>linkedin.com/in/aaronamano</a></p>
                 </div>
                 <footer className="text-center text-tertiary text-sm italic max-w-md">
-                    "You just keep your head down, you just keep working and working away. It's just—you know, you just don't give up. You keep going, you keep pushing."
-                    — Lewis Hamilton
+                    “The biggest mistake we make in our life is thinking we have time."<br />
+                    — Kobe Bryant
                 </footer>
             </div>
         </div>

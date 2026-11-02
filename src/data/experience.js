@@ -1,10 +1,10 @@
 export const experience = [
   {
     title: "Software Engineer Intern",
-    organization: "🥷🏼",
+    organization: "Stealth Startup",
     dateRange: "Oct 2026 — Present",
     location: "Rochester Hills, MI",
-    description: '',
+    description: 'Helping lower-income Michigan residents access benefits',
   },
   {
     title: "Technical Lead",
@@ -12,6 +12,13 @@ export const experience = [
     dateRange: "Sep 2026 — Present",
     location: "Dearborn, MI",
     description: 'Hosting workshops on Google AI Skills',
+  },
+  {
+    title: "Fullstack Developer",
+    organization: "Hack Dearborn 5",
+    dateRange: "Aug 2026 — Sep 2026",
+    location: "Dearborn, MI",
+    description: 'Optimized the Hack Dearborn 5 website and built an in-house registration form for it',
   },
   {
     title: "Backend Developer",

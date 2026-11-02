@@ -40,7 +40,7 @@ function App() {
   return (
     <>
       <ThemeToggle />
-      <main className="max-w-6xl mx-auto py-12 px-4 sm:px-6">
+      <main className={`mx-auto py-12 px-4 sm:px-6 ${activeTab === TABS.EXPERIENCE ? 'max-w-7xl' : 'max-w-6xl'}`}>
         <div className="flex flex-wrap justify-center mb-12 gap-8 max-sm:gap-4">
           {tabs.map((tab) => (
             <button
