@@ -38,6 +38,23 @@ body {
 .hover-bg-secondary:hover { background-color: rgb(var(--bg-secondary)); }
 .hover-text-secondary:hover { color: rgb(var(--text-secondary)); }
 
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  color: rgb(var(--text-primary));
+  border-radius: 0.5rem;
+  transition: background-color 0.2s ease;
+}
+
+.social-link:hover { background-color: rgb(var(--bg-tertiary)); }
+.social-link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
 .theme-toggle {
   position: fixed;
   top: 1.5rem;

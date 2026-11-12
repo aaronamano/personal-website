@@ -10,6 +10,10 @@ const dateFormatter = new Intl.DateTimeFormat('en-US', {
 export default function Workshops() {
   return (
     <section aria-label="Workshops">
+      <p className="text-normal mb-3">
+        If the previews are unavailable, open the PDFs with the titles in blue.
+      </p>
+
       {workshops.length === 0 ? (
         <p className="text-secondary">Workshop details coming soon.</p>
       ) : (
@@ -37,9 +41,6 @@ export default function Workshops() {
                 loading="lazy"
                 className="block w-full max-w-xl aspect-video border-0"
               />
-              <p className="px-4 py-2 text-xs text-tertiary">
-                If the preview is unavailable, open the PDF using the title above.
-              </p>
             </article>
           ))}
         </div>
