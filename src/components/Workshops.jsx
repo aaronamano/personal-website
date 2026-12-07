@@ -24,19 +24,13 @@ export default function Workshops() {
                 <span className="text-sm text-tertiary">Date to be announced</span>
               )}
               <h3 className="mt-1 text-md font-medium text-primary">
-                <a href={workshop.url} target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline underline-offset-4">
+                <a href={workshop.url} target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:underline underline-offset-4">
                   {workshop.title}
                 </a>
               </h3>
               <p className="mt-2 mb-4 text-sm text-secondary leading-relaxed">
                 {workshop.description}
               </p>
-              <iframe
-                src={workshop.url}
-                title={`${workshop.title} — PDF preview`}
-                loading="lazy"
-                className="block w-full max-w-xl aspect-video border-0"
-              />
             </article>
           ))}
         </div>

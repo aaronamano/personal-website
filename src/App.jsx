@@ -4,10 +4,12 @@ import AboutMe from './components/AboutMe';
 import Experience from './components/Experience';
 import Piano from './components/Piano';
 import Workshops from './components/Workshops';
+import Projects from './components/Projects';
 
 const TABS = {
   ABOUTME: 'aboutme',
   EXPERIENCE: 'experience',
+  PROJECTS: 'projects',
   PIANO: 'piano',
   WORKSHOPS: 'workshops'
 };
@@ -18,8 +20,9 @@ function App() {
   const tabs = [
     { id: TABS.ABOUTME, label: 'me' },
     { id: TABS.EXPERIENCE, label: 'xp' },
+    { id: TABS.PROJECTS, label: 'builds' },
     { id: TABS.PIANO, label: 'piano' },
-    { id: TABS.WORKSHOPS, label: 'Workshops' }
+    { id: TABS.WORKSHOPS, label: 'workshops' }
   ];
 
   const renderContent = () => {
@@ -28,6 +31,8 @@ function App() {
         return <AboutMe />;
       case TABS.EXPERIENCE:
         return <Experience />;
+      case TABS.PROJECTS:
+        return <Projects />;
       case TABS.PIANO:
         return <Piano />;
       case TABS.WORKSHOPS:
