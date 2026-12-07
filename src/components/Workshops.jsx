@@ -10,10 +10,6 @@ const dateFormatter = new Intl.DateTimeFormat('en-US', {
 export default function Workshops() {
   return (
     <section aria-label="Workshops">
-      <p className="text-normal mb-3">
-        If the previews are unavailable, open the PDFs with the titles in blue.
-      </p>
-
       {workshops.length === 0 ? (
         <p className="text-secondary">Workshop details coming soon.</p>
       ) : (
@@ -27,7 +23,7 @@ export default function Workshops() {
               ) : (
                 <span className="text-sm text-tertiary">Date to be announced</span>
               )}
-              <h3 className="mt-1 text-lg font-medium text-primary">
+              <h3 className="mt-1 text-md font-medium text-primary">
                 <a href={workshop.url} target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline underline-offset-4">
                   {workshop.title}
                 </a>

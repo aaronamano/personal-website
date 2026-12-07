@@ -6,11 +6,21 @@ export default function Experience() {
             {experience.map((item, index) => (
                 <div key={index} className="mb-5">
                     <h3 className="text-normal text-sm mb-1">
-                        {item.title} @ {item.organization} 🔹 {item.dateRange}
+                        {item.title} @{' '}
+                        {item.orgUrl ? (
+                            <a
+                                href={item.orgUrl}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="hover:underline underline-offset-4 font-bold"
+                            >
+                                {item.organization}
+                            </a>
+                        ) : (
+                            item.organization
+                        )}
+                        {' '}• {item.dateRange}
                     </h3>
-                    <p className="text-secondary text-sm">
-                        {item.description}
-                    </p>
                 </div>
             ))}
         </div>

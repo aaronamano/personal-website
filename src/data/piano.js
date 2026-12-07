@@ -26,32 +26,32 @@ export const pianoVideos = [
   },
   {
     title: "Beethoven - Sonata in G major, Op. 49 No. 2 Mvt. 1",
-    url: "https://drive.google.com/file/d/1xS7cWAz57IhAMAPZEfVXeoSmLLq5OboB/view?usp=drive_link",
+    url: "https://youtu.be/6vR_9lshSE0",
     year: "2019"
   },
   {
     title: "Chopin - Nocturne in E-flat major, Op. 9 No.2",
-    url: "https://drive.google.com/file/d/1zEY6vN5a-Ii_R4K-UGzG17GCI5aCWub9/view?usp=drive_link",
+    url: "https://youtu.be/oWjVl8Upgfo",
     year: "2019"
   },
   {
     title: "Chopin - Waltz in C-sharp minor, Op. 69 No. 2",
-    url: "https://drive.google.com/file/d/1Ck78A2jT1lbBFJtXvsrh7a5mSb5ReXQ5/view?usp=drive_link",
+    url: "https://youtu.be/WwkjVHnUlh4",
     year: "2024"
   },
   {
     title: "Rachmaninoff - Elegie in E-flat minor, Op. 3 No. 1",
-    url: "https://drive.google.com/file/d/1y7HWxYnZDXA-snFB_4_vfGeQS_YYOraT/view?usp=drive_link",
+    url: "https://youtu.be/FsJppLKbHxo",
     year: "2024"
   },
   {
     title: "Debussy - Le Petit Negre, L. 114 CD 122",
-    url: "https://drive.google.com/file/d/10BRpLxDiaWX3gshU1ttpvVHtEI7dFNum/view?usp=drive_link",
+    url: "https://youtu.be/AlI11FPYlrw",
     year: "2017"
   },
   {
     title: "Beethoven - Sonata in C minor, Op. 10 No. 1 Mvt. 1",
-    url: "https://drive.google.com/file/d/14Rt8kLo02zz4cb2gtX9yBIs72KXcmPWe/view?usp=sharing",
+    url: "https://youtu.be/MpF9Ihvn2cc",
     year: "2021"
   }
 

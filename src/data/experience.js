@@ -2,43 +2,43 @@ export const experience = [
   {
     title: "Software Engineer Intern",
     organization: "Stealth Startup",
+    orgUrl: "",
     dateRange: "Oct 2026 — Present",
-    location: "Rochester Hills, MI",
-    description: 'Helping lower-income Michigan residents access benefits',
+    location: "Rochester Hills, MI"
   },
   {
     title: "Technical Lead",
     organization: "Google Developer Groups on Campus at UM-Dearborn",
+    orgUrl: "https://gdg.community.dev/gdg-on-campus-university-of-michigan-dearborn-dearborn-united-states/",
     dateRange: "Sep 2026 — Present",
-    location: "Dearborn, MI",
-    description: 'Hosting workshops on Google AI Skills',
+    location: "Dearborn, MI"
   },
   {
     title: "Fullstack Developer",
     organization: "Hack Dearborn 5",
+    orgUrl: "https://www.linkedin.com/company/hack-dearborn/about/",
     dateRange: "Aug 2026 — Sep 2026",
-    location: "Dearborn, MI",
-    description: 'Optimized the Hack Dearborn 5 website and built an in-house registration form for it',
+    location: "Dearborn, MI"
   },
   {
     title: "Backend Developer",
     organization: "Filipino Americans in Tech",
+    orgUrl: "https://www.linkedin.com/company/filipino-americans-in-tech/about/",
     dateRange: "Dec 2025 — May 2026",
-    location: "Remote",
-    description: 'Developed 2 Discord bots to scrape and post news for 270+ members',
+    location: "Remote"
   },
   {
     title: "Technical Lead",
     organization: "Google Developer Groups on Campus at UM-Dearborn",
+    orgUrl: "https://gdg.community.dev/gdg-on-campus-university-of-michigan-dearborn-dearborn-united-states/",
     dateRange: "Nov 2025 — April 2026",
-    location: "Dearborn, MI",
-    description: 'Hosted workshops on fullstack dev, bringing in 40+ attendees total',
+    location: "Dearborn, MI"
   },
   {
     title: "Frontend Developer",
     organization: "Google Developer Groups Detroit",
+    orgUrl: "https://gdg.community.dev/gdg-detroit/",
     dateRange: "Sep 2025 — Oct 2025",
-    location: "Detroit, MI",
-    description: 'Built the job board component for the Michigan Devfest 2025 website, delivering opportunities (from 6 job sponsors) for 600+ attendees',
+    location: "Detroit, MI"
   },
 ];

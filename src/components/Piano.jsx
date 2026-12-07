@@ -6,7 +6,7 @@ export default function Piano() {
       <div className="space-y-4">
         {[...pianoVideos].sort((a, b) => b.year - a.year).map((video, index) => (
           <div key={index}>
-            <a href={video.url} target="_blank" rel="noopener noreferrer" className="text-blue-600 text-lg hover:underline underline-offset-4">{video.title}</a>
+            <a href={video.url} target="_blank" rel="noopener noreferrer" className="text-blue-600 text-md hover:underline underline-offset-4">{video.title}</a>
             {video.year && <span className="text-sm text-tertiary ml-2">({video.year})</span>}
           </div>
         ))}
